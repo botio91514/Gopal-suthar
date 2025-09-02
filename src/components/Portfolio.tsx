@@ -45,8 +45,44 @@ const Portfolio = () => {
       image: '/p5.png',
       technologies: ['React', 'Tailwind', 'googleapi'],
       github: '#',
-      demo: 'https://digital-marketing-website.000webhostapp.com/',
+      demo: 'https://gatistwam.netlify.app/',
       category: 'Web Development'
+    },
+    {
+      title: 'Gym Trainer Portfolio',
+      description: 'Elite trainer portfolio showcasing transformation stories, training highlights, and proven results. Includes client testimonials, gallery, and contact information for personal training and nutrition guidance.',
+      image: '/gymtrainer.png',
+      technologies: ['React', 'Tailwind', 'Fitness Portfolio', 'Gallery', 'Contact'],
+      github: '#',
+      demo: 'https://maulin-christian.netlify.app/',
+      category: 'Portfolio'
+    },
+    {
+      title: 'Sharable Notes (Next Gen Notes)',
+      description: 'A modern notes application enabling real-time collaboration, sharing, and advanced organization features. Built for productivity and seamless teamwork.',
+      image: '/sharablenotes.png',
+      technologies: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'Tailwind'],
+      github: '#',
+      demo: 'https://nextgennotes.netlify.app/',
+      category: 'Web App'
+    },
+    {
+      title: 'Prompt Quest (Prompt Engineering)',
+      description: 'A platform for exploring, testing, and sharing AI prompts. Includes prompt templates, community sharing, and analytics for prompt effectiveness.',
+      image: '/promptquest.png',
+      technologies: ['React', 'Next.js', 'OpenAI API', 'Tailwind'],
+      github: '#',
+      demo: 'https://promptquestt.netlify.app/',
+      category: 'AI Tools'
+    },
+    {
+      title: 'Pet Shop Website',
+      description: 'An e-commerce site for pet products featuring product browsing, secure checkout, and user reviews. Designed for a delightful shopping experience.',
+      image: '/petshop.png',
+      technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind'],
+      github: '#',
+      demo: 'https://petsspot1.netlify.app/',
+      category: 'E-commerce'
     }
   ];
 

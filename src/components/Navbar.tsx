@@ -37,7 +37,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold text-white">
             Gopal Suthar<span className="text-transparent bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text">.</span>
-          </div>
+          </div>  
           
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8">

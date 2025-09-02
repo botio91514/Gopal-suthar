@@ -25,7 +25,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <h3 className="text-2xl font-bold mb-4">
-              Hisham<span className="text-transparent bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text">.</span>
+              Gopal<span className="text-transparent bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text">.</span>
             </h3>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Frontend Developer & UI/UX Designer passionate about creating 
